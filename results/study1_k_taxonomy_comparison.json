@@ -1,0 +1,796 @@
+{
+  "n_proteins": 1068,
+  "summary": [
+    {
+      "k": 2,
+      "min_cluster_n": 414,
+      "silhouette": 0.3455,
+      "calinski_harabasz": 645.71,
+      "davies_bouldin": 1.189,
+      "rep_acc": 0.8377,
+      "rep_bacc": 0.8311,
+      "rep_ari": 0.4545,
+      "rep_nmi": 0.3452,
+      "nmi_cath": 0.0122,
+      "nmi_sword": 0.0003,
+      "nmi_enzyme": 0.0126,
+      "n_sig_enr_fdr10": 5
+    },
+    {
+      "k": 3,
+      "min_cluster_n": 208,
+      "silhouette": 0.2761,
+      "calinski_harabasz": 556.11,
+      "davies_bouldin": 1.2859,
+      "rep_acc": 0.7606,
+      "rep_bacc": 0.7612,
+      "rep_ari": 0.4034,
+      "rep_nmi": 0.3647,
+      "nmi_cath": 0.0119,
+      "nmi_sword": 0.0026,
+      "nmi_enzyme": 0.007,
+      "n_sig_enr_fdr10": 4
+    },
+    {
+      "k": 4,
+      "min_cluster_n": 62,
+      "silhouette": 0.2445,
+      "calinski_harabasz": 471.72,
+      "davies_bouldin": 1.3855,
+      "rep_acc": 0.7013,
+      "rep_bacc": 0.6856,
+      "rep_ari": 0.3638,
+      "rep_nmi": 0.3468,
+      "nmi_cath": 0.011,
+      "nmi_sword": 0.0004,
+      "nmi_enzyme": 0.0107,
+      "n_sig_enr_fdr10": 2
+    },
+    {
+      "k": 5,
+      "min_cluster_n": 80,
+      "silhouette": 0.2398,
+      "calinski_harabasz": 419.19,
+      "davies_bouldin": 1.3797,
+      "rep_acc": 0.6539,
+      "rep_bacc": 0.6425,
+      "rep_ari": 0.3446,
+      "rep_nmi": 0.343,
+      "nmi_cath": 0.0111,
+      "nmi_sword": 0.016,
+      "nmi_enzyme": 0.0095,
+      "n_sig_enr_fdr10": 1
+    },
+    {
+      "k": 6,
+      "min_cluster_n": 56,
+      "silhouette": 0.1896,
+      "calinski_harabasz": 381.26,
+      "davies_bouldin": 1.4796,
+      "rep_acc": 0.6055,
+      "rep_bacc": 0.615,
+      "rep_ari": 0.2847,
+      "rep_nmi": 0.3518,
+      "nmi_cath": 0.0138,
+      "nmi_sword": 0.0192,
+      "nmi_enzyme": 0.0099,
+      "n_sig_enr_fdr10": 2
+    },
+    {
+      "k": 7,
+      "min_cluster_n": 55,
+      "silhouette": 0.195,
+      "calinski_harabasz": 353.55,
+      "davies_bouldin": 1.4061,
+      "rep_acc": 0.564,
+      "rep_bacc": 0.571,
+      "rep_ari": 0.2549,
+      "rep_nmi": 0.3404,
+      "nmi_cath": 0.0139,
+      "nmi_sword": 0.0184,
+      "nmi_enzyme": 0.0089,
+      "n_sig_enr_fdr10": 1
+    }
+  ],
+  "details": {
+    "2": {
+      "summary": {
+        "k": 2,
+        "min_cluster_n": 414,
+        "silhouette": 0.3455,
+        "calinski_harabasz": 645.71,
+        "davies_bouldin": 1.189,
+        "rep_acc": 0.8377,
+        "rep_bacc": 0.8311,
+        "rep_ari": 0.4545,
+        "rep_nmi": 0.3452,
+        "nmi_cath": 0.0122,
+        "nmi_sword": 0.0003,
+        "nmi_enzyme": 0.0126,
+        "n_sig_enr_fdr10": 5
+      },
+      "profiles": [
+        {
+          "cluster": 0,
+          "count": 654,
+          "pct": 61.2,
+          "mean_rmsf": 1.1,
+          "pc13_pct": 53.0,
+          "lpf2_pct": 56.6,
+          "hinge_ratio": 1.24,
+          "mid_term": 0.64,
+          "dccm_p5": -0.35,
+          "sword_multi_pct": 30.3,
+          "enzyme_pct": 35.0
+        },
+        {
+          "cluster": 1,
+          "count": 414,
+          "pct": 38.8,
+          "mean_rmsf": 2.9,
+          "pc13_pct": 75.8,
+          "lpf2_pct": 71.1,
+          "hinge_ratio": 1.61,
+          "mid_term": 0.49,
+          "dccm_p5": -0.59,
+          "sword_multi_pct": 32.1,
+          "enzyme_pct": 23.9
+        }
+      ],
+      "enrichment_fdr10": [
+        {
+          "ontology": "go_f",
+          "cluster": 1,
+          "term": "identical protein binding",
+          "in_cluster": 52,
+          "total_term": 82,
+          "odds": 2.99,
+          "p": 2.3060622041477475e-06,
+          "q_fdr": 0.00012
+        },
+        {
+          "ontology": "go_f",
+          "cluster": 1,
+          "term": "protein-containing complex binding",
+          "in_cluster": 11,
+          "total_term": 14,
+          "odds": 5.92,
+          "p": 0.0027537798702585064,
+          "q_fdr": 0.06884
+        },
+        {
+          "ontology": "go_f",
+          "cluster": 1,
+          "term": "metal ion binding",
+          "in_cluster": 21,
+          "total_term": 34,
+          "odds": 2.63,
+          "p": 0.004914107665855225,
+          "q_fdr": 0.0819
+        },
+        {
+          "ontology": "ec_top",
+          "cluster": 1,
+          "term": "Non-Enzyme",
+          "in_cluster": 290,
+          "total_term": 669,
+          "odds": 1.7,
+          "p": 4.048408808141174e-05,
+          "q_fdr": 0.00065
+        },
+        {
+          "ontology": "ec_top",
+          "cluster": 0,
+          "term": "EC3_Hydrolases",
+          "in_cluster": 71,
+          "total_term": 97,
+          "odds": 1.82,
+          "p": 0.006745271844930477,
+          "q_fdr": 0.05396
+        }
+      ]
+    },
+    "3": {
+      "summary": {
+        "k": 3,
+        "min_cluster_n": 208,
+        "silhouette": 0.2761,
+        "calinski_harabasz": 556.11,
+        "davies_bouldin": 1.2859,
+        "rep_acc": 0.7606,
+        "rep_bacc": 0.7612,
+        "rep_ari": 0.4034,
+        "rep_nmi": 0.3647,
+        "nmi_cath": 0.0119,
+        "nmi_sword": 0.0026,
+        "nmi_enzyme": 0.007,
+        "n_sig_enr_fdr10": 4
+      },
+      "profiles": [
+        {
+          "cluster": 0,
+          "count": 454,
+          "pct": 42.5,
+          "mean_rmsf": 1.0,
+          "pc13_pct": 48.6,
+          "lpf2_pct": 54.0,
+          "hinge_ratio": 1.24,
+          "mid_term": 0.77,
+          "dccm_p5": -0.33,
+          "sword_multi_pct": 30.4,
+          "enzyme_pct": 35.5
+        },
+        {
+          "cluster": 1,
+          "count": 406,
+          "pct": 38.0,
+          "mean_rmsf": 1.64,
+          "pc13_pct": 68.3,
+          "lpf2_pct": 65.4,
+          "hinge_ratio": 1.27,
+          "mid_term": 0.35,
+          "dccm_p5": -0.45,
+          "sword_multi_pct": 28.6,
+          "enzyme_pct": 29.1
+        },
+        {
+          "cluster": 2,
+          "count": 208,
+          "pct": 19.5,
+          "mean_rmsf": 3.86,
+          "pc13_pct": 78.0,
+          "lpf2_pct": 74.2,
+          "hinge_ratio": 1.91,
+          "mid_term": 0.62,
+          "dccm_p5": -0.65,
+          "sword_multi_pct": 37.0,
+          "enzyme_pct": 23.6
+        }
+      ],
+      "enrichment_fdr10": [
+        {
+          "ontology": "go_f",
+          "cluster": 2,
+          "term": "identical protein binding",
+          "in_cluster": 34,
+          "total_term": 82,
+          "odds": 3.31,
+          "p": 1.4231295994867872e-06,
+          "q_fdr": 0.00011
+        },
+        {
+          "ontology": "go_p",
+          "cluster": 1,
+          "term": "symbiont-mediated suppression of host type I interferon-mediated signaling pathway",
+          "in_cluster": 14,
+          "total_term": 18,
+          "odds": 5.88,
+          "p": 0.0006388157088786948,
+          "q_fdr": 0.03641
+        },
+        {
+          "ontology": "go_p",
+          "cluster": 2,
+          "term": "positive regulation of transcription by RNA polymerase II",
+          "in_cluster": 11,
+          "total_term": 24,
+          "odds": 3.64,
+          "p": 0.0027218835496908575,
+          "q_fdr": 0.07757
+        },
+        {
+          "ontology": "go_c",
+          "cluster": 2,
+          "term": "nucleoplasm",
+          "in_cluster": 21,
+          "total_term": 55,
+          "odds": 2.73,
+          "p": 0.0007212959630559004,
+          "q_fdr": 0.0541
+        }
+      ]
+    },
+    "4": {
+      "summary": {
+        "k": 4,
+        "min_cluster_n": 62,
+        "silhouette": 0.2445,
+        "calinski_harabasz": 471.72,
+        "davies_bouldin": 1.3855,
+        "rep_acc": 0.7013,
+        "rep_bacc": 0.6856,
+        "rep_ari": 0.3638,
+        "rep_nmi": 0.3468,
+        "nmi_cath": 0.011,
+        "nmi_sword": 0.0004,
+        "nmi_enzyme": 0.0107,
+        "n_sig_enr_fdr10": 2
+      },
+      "profiles": [
+        {
+          "cluster": 0,
+          "count": 423,
+          "pct": 39.6,
+          "mean_rmsf": 0.99,
+          "pc13_pct": 48.0,
+          "lpf2_pct": 53.7,
+          "hinge_ratio": 1.24,
+          "mid_term": 0.79,
+          "dccm_p5": -0.33,
+          "sword_multi_pct": 31.0,
+          "enzyme_pct": 35.5
+        },
+        {
+          "cluster": 1,
+          "count": 311,
+          "pct": 29.1,
+          "mean_rmsf": 1.38,
+          "pc13_pct": 65.0,
+          "lpf2_pct": 63.7,
+          "hinge_ratio": 1.25,
+          "mid_term": 0.33,
+          "dccm_p5": -0.39,
+          "sword_multi_pct": 29.3,
+          "enzyme_pct": 32.8
+        },
+        {
+          "cluster": 2,
+          "count": 272,
+          "pct": 25.5,
+          "mean_rmsf": 2.57,
+          "pc13_pct": 75.4,
+          "lpf2_pct": 69.7,
+          "hinge_ratio": 1.51,
+          "mid_term": 0.5,
+          "dccm_p5": -0.61,
+          "sword_multi_pct": 32.7,
+          "enzyme_pct": 24.6
+        },
+        {
+          "cluster": 3,
+          "count": 62,
+          "pct": 5.8,
+          "mean_rmsf": 6.04,
+          "pc13_pct": 81.2,
+          "lpf2_pct": 80.7,
+          "hinge_ratio": 2.5,
+          "mid_term": 0.71,
+          "dccm_p5": -0.68,
+          "sword_multi_pct": 32.3,
+          "enzyme_pct": 14.5
+        }
+      ],
+      "enrichment_fdr10": [
+        {
+          "ontology": "go_f",
+          "cluster": 2,
+          "term": "identical protein binding",
+          "in_cluster": 36,
+          "total_term": 82,
+          "odds": 2.49,
+          "p": 0.00011860810101913499,
+          "q_fdr": 0.01186
+        },
+        {
+          "ontology": "ec_top",
+          "cluster": 2,
+          "term": "Non-Enzyme",
+          "in_cluster": 193,
+          "total_term": 669,
+          "odds": 1.64,
+          "p": 0.0005843465740095627,
+          "q_fdr": 0.0187
+        }
+      ]
+    },
+    "5": {
+      "summary": {
+        "k": 5,
+        "min_cluster_n": 80,
+        "silhouette": 0.2398,
+        "calinski_harabasz": 419.19,
+        "davies_bouldin": 1.3797,
+        "rep_acc": 0.6539,
+        "rep_bacc": 0.6425,
+        "rep_ari": 0.3446,
+        "rep_nmi": 0.343,
+        "nmi_cath": 0.0111,
+        "nmi_sword": 0.016,
+        "nmi_enzyme": 0.0095,
+        "n_sig_enr_fdr10": 1
+      },
+      "profiles": [
+        {
+          "cluster": 0,
+          "count": 363,
+          "pct": 34.0,
+          "mean_rmsf": 0.94,
+          "pc13_pct": 46.6,
+          "lpf2_pct": 52.9,
+          "hinge_ratio": 1.23,
+          "mid_term": 0.82,
+          "dccm_p5": -0.32,
+          "sword_multi_pct": 29.2,
+          "enzyme_pct": 36.1
+        },
+        {
+          "cluster": 1,
+          "count": 293,
+          "pct": 27.4,
+          "mean_rmsf": 1.29,
+          "pc13_pct": 62.6,
+          "lpf2_pct": 62.1,
+          "hinge_ratio": 1.23,
+          "mid_term": 0.32,
+          "dccm_p5": -0.37,
+          "sword_multi_pct": 28.7,
+          "enzyme_pct": 31.7
+        },
+        {
+          "cluster": 2,
+          "count": 169,
+          "pct": 15.8,
+          "mean_rmsf": 2.01,
+          "pc13_pct": 68.8,
+          "lpf2_pct": 64.9,
+          "hinge_ratio": 1.59,
+          "mid_term": 0.75,
+          "dccm_p5": -0.57,
+          "sword_multi_pct": 49.1,
+          "enzyme_pct": 32.0
+        },
+        {
+          "cluster": 3,
+          "count": 163,
+          "pct": 15.3,
+          "mean_rmsf": 2.53,
+          "pc13_pct": 78.2,
+          "lpf2_pct": 72.1,
+          "hinge_ratio": 1.31,
+          "mid_term": 0.28,
+          "dccm_p5": -0.59,
+          "sword_multi_pct": 19.6,
+          "enzyme_pct": 22.7
+        },
+        {
+          "cluster": 4,
+          "count": 80,
+          "pct": 7.5,
+          "mean_rmsf": 5.56,
+          "pc13_pct": 80.4,
+          "lpf2_pct": 79.6,
+          "hinge_ratio": 2.36,
+          "mid_term": 0.71,
+          "dccm_p5": -0.67,
+          "sword_multi_pct": 32.5,
+          "enzyme_pct": 16.2
+        }
+      ],
+      "enrichment_fdr10": [
+        {
+          "ontology": "ec_top",
+          "cluster": 3,
+          "term": "Non-Enzyme",
+          "in_cluster": 121,
+          "total_term": 669,
+          "odds": 1.88,
+          "p": 0.00048214538004245254,
+          "q_fdr": 0.01929
+        }
+      ]
+    },
+    "6": {
+      "summary": {
+        "k": 6,
+        "min_cluster_n": 56,
+        "silhouette": 0.1896,
+        "calinski_harabasz": 381.26,
+        "davies_bouldin": 1.4796,
+        "rep_acc": 0.6055,
+        "rep_bacc": 0.615,
+        "rep_ari": 0.2847,
+        "rep_nmi": 0.3518,
+        "nmi_cath": 0.0138,
+        "nmi_sword": 0.0192,
+        "nmi_enzyme": 0.0099,
+        "n_sig_enr_fdr10": 2
+      },
+      "profiles": [
+        {
+          "cluster": 0,
+          "count": 201,
+          "pct": 18.8,
+          "mean_rmsf": 0.84,
+          "pc13_pct": 43.7,
+          "lpf2_pct": 50.5,
+          "hinge_ratio": 1.2,
+          "mid_term": 1.0,
+          "dccm_p5": -0.3,
+          "sword_multi_pct": 25.9,
+          "enzyme_pct": 36.3
+        },
+        {
+          "cluster": 1,
+          "count": 289,
+          "pct": 27.1,
+          "mean_rmsf": 1.14,
+          "pc13_pct": 52.8,
+          "lpf2_pct": 57.2,
+          "hinge_ratio": 1.26,
+          "mid_term": 0.5,
+          "dccm_p5": -0.35,
+          "sword_multi_pct": 33.6,
+          "enzyme_pct": 34.6
+        },
+        {
+          "cluster": 2,
+          "count": 220,
+          "pct": 20.6,
+          "mean_rmsf": 1.44,
+          "pc13_pct": 68.4,
+          "lpf2_pct": 65.7,
+          "hinge_ratio": 1.23,
+          "mid_term": 0.28,
+          "dccm_p5": -0.41,
+          "sword_multi_pct": 25.9,
+          "enzyme_pct": 29.5
+        },
+        {
+          "cluster": 3,
+          "count": 147,
+          "pct": 13.8,
+          "mean_rmsf": 2.07,
+          "pc13_pct": 70.2,
+          "lpf2_pct": 64.3,
+          "hinge_ratio": 1.64,
+          "mid_term": 0.79,
+          "dccm_p5": -0.58,
+          "sword_multi_pct": 53.1,
+          "enzyme_pct": 34.0
+        },
+        {
+          "cluster": 4,
+          "count": 155,
+          "pct": 14.5,
+          "mean_rmsf": 2.93,
+          "pc13_pct": 78.1,
+          "lpf2_pct": 73.1,
+          "hinge_ratio": 1.42,
+          "mid_term": 0.35,
+          "dccm_p5": -0.61,
+          "sword_multi_pct": 19.4,
+          "enzyme_pct": 20.0
+        },
+        {
+          "cluster": 5,
+          "count": 56,
+          "pct": 5.2,
+          "mean_rmsf": 6.21,
+          "pc13_pct": 81.2,
+          "lpf2_pct": 81.6,
+          "hinge_ratio": 2.53,
+          "mid_term": 0.73,
+          "dccm_p5": -0.68,
+          "sword_multi_pct": 30.4,
+          "enzyme_pct": 16.1
+        }
+      ],
+      "enrichment_fdr10": [
+        {
+          "ontology": "ec_top",
+          "cluster": 4,
+          "term": "Non-Enzyme",
+          "in_cluster": 119,
+          "total_term": 669,
+          "odds": 2.18,
+          "p": 3.9140310262074944e-05,
+          "q_fdr": 0.00188
+        },
+        {
+          "ontology": "ec_top",
+          "cluster": 0,
+          "term": "EC3_Hydrolases",
+          "in_cluster": 31,
+          "total_term": 97,
+          "odds": 2.21,
+          "p": 0.0007907318825769263,
+          "q_fdr": 0.01898
+        }
+      ]
+    },
+    "7": {
+      "summary": {
+        "k": 7,
+        "min_cluster_n": 55,
+        "silhouette": 0.195,
+        "calinski_harabasz": 353.55,
+        "davies_bouldin": 1.4061,
+        "rep_acc": 0.564,
+        "rep_bacc": 0.571,
+        "rep_ari": 0.2549,
+        "rep_nmi": 0.3404,
+        "nmi_cath": 0.0139,
+        "nmi_sword": 0.0184,
+        "nmi_enzyme": 0.0089,
+        "n_sig_enr_fdr10": 1
+      },
+      "profiles": [
+        {
+          "cluster": 0,
+          "count": 174,
+          "pct": 16.3,
+          "mean_rmsf": 0.81,
+          "pc13_pct": 41.9,
+          "lpf2_pct": 48.9,
+          "hinge_ratio": 1.2,
+          "mid_term": 0.83,
+          "dccm_p5": -0.29,
+          "sword_multi_pct": 23.0,
+          "enzyme_pct": 35.1
+        },
+        {
+          "cluster": 1,
+          "count": 259,
+          "pct": 24.3,
+          "mean_rmsf": 1.14,
+          "pc13_pct": 52.9,
+          "lpf2_pct": 56.6,
+          "hinge_ratio": 1.27,
+          "mid_term": 0.44,
+          "dccm_p5": -0.35,
+          "sword_multi_pct": 36.3,
+          "enzyme_pct": 35.9
+        },
+        {
+          "cluster": 2,
+          "count": 85,
+          "pct": 8.0,
+          "mean_rmsf": 1.18,
+          "pc13_pct": 57.5,
+          "lpf2_pct": 62.8,
+          "hinge_ratio": 1.26,
+          "mid_term": 1.44,
+          "dccm_p5": -0.37,
+          "sword_multi_pct": 24.7,
+          "enzyme_pct": 38.8
+        },
+        {
+          "cluster": 3,
+          "count": 212,
+          "pct": 19.9,
+          "mean_rmsf": 1.43,
+          "pc13_pct": 68.8,
+          "lpf2_pct": 65.8,
+          "hinge_ratio": 1.22,
+          "mid_term": 0.28,
+          "dccm_p5": -0.41,
+          "sword_multi_pct": 25.5,
+          "enzyme_pct": 28.3
+        },
+        {
+          "cluster": 4,
+          "count": 142,
+          "pct": 13.3,
+          "mean_rmsf": 2.23,
+          "pc13_pct": 71.1,
+          "lpf2_pct": 63.6,
+          "hinge_ratio": 1.68,
+          "mid_term": 0.64,
+          "dccm_p5": -0.6,
+          "sword_multi_pct": 52.8,
+          "enzyme_pct": 29.6
+        },
+        {
+          "cluster": 5,
+          "count": 141,
+          "pct": 13.2,
+          "mean_rmsf": 2.97,
+          "pc13_pct": 78.2,
+          "lpf2_pct": 74.4,
+          "hinge_ratio": 1.4,
+          "mid_term": 0.35,
+          "dccm_p5": -0.61,
+          "sword_multi_pct": 22.0,
+          "enzyme_pct": 22.0
+        },
+        {
+          "cluster": 6,
+          "count": 55,
+          "pct": 5.1,
+          "mean_rmsf": 6.27,
+          "pc13_pct": 81.2,
+          "lpf2_pct": 81.8,
+          "hinge_ratio": 2.51,
+          "mid_term": 0.73,
+          "dccm_p5": -0.68,
+          "sword_multi_pct": 29.1,
+          "enzyme_pct": 14.5
+        }
+      ],
+      "enrichment_fdr10": [
+        {
+          "ontology": "ec_top",
+          "cluster": 5,
+          "term": "Non-Enzyme",
+          "in_cluster": 105,
+          "total_term": 669,
+          "odds": 1.88,
+          "p": 0.0010149379200497545,
+          "q_fdr": 0.05684
+        }
+      ]
+    }
+  },
+  "contingency_k4_to_k5": [
+    [
+      363,
+      37,
+      23,
+      0,
+      0
+    ],
+    [
+      0,
+      256,
+      31,
+      24,
+      0
+    ],
+    [
+      0,
+      0,
+      115,
+      139,
+      18
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      62
+    ]
+  ],
+  "contingency_k5_to_k6": [
+    [
+      201,
+      161,
+      0,
+      1,
+      0,
+      0
+    ],
+    [
+      0,
+      116,
+      177,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      12,
+      8,
+      142,
+      7,
+      0
+    ],
+    [
+      0,
+      0,
+      35,
+      0,
+      128,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      4,
+      20,
+      56
+    ]
+  ]
+}

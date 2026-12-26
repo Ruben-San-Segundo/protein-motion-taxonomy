@@ -1,0 +1,715 @@
+{
+  "n_proteins": 1068,
+  "cka": {
+    "Seq_vs_Static": 0.1036,
+    "Seq_vs_DynR1": 0.044,
+    "Static_vs_DynR1": 0.1569,
+    "DynR1_vs_DynR2": 0.6747,
+    "Seq_vs_GO": 0.027,
+    "Static_vs_GO": 0.0276,
+    "DynR1_vs_GO": 0.0189
+  },
+  "k_selection": [
+    {
+      "k": 2,
+      "sil": 0.3455,
+      "ch": 645.71
+    },
+    {
+      "k": 3,
+      "sil": 0.2761,
+      "ch": 556.11
+    },
+    {
+      "k": 4,
+      "sil": 0.2445,
+      "ch": 471.72
+    },
+    {
+      "k": 5,
+      "sil": 0.2427,
+      "ch": 419.07
+    },
+    {
+      "k": 6,
+      "sil": 0.1895,
+      "ch": 381.26
+    },
+    {
+      "k": 7,
+      "sil": 0.195,
+      "ch": 353.55
+    }
+  ],
+  "reproducibility": {
+    "R1_vs_R2": {
+      "acc": 0.7125,
+      "ari": 0.3732,
+      "nmi": 0.3602
+    },
+    "R1_vs_R3": {
+      "acc": 0.7013,
+      "ari": 0.3681,
+      "nmi": 0.3434
+    },
+    "R2_vs_R3": {
+      "acc": 0.6901,
+      "ari": 0.3502,
+      "nmi": 0.3369
+    }
+  },
+  "orthogonality": {
+    "Motion_vs_CATH": {
+      "nmi": 0.011,
+      "ari": 0.017
+    },
+    "Motion_vs_SWORD": {
+      "nmi": 0.0004,
+      "ari": 0.0003
+    },
+    "Motion_vs_Enzyme": {
+      "nmi": 0.0107,
+      "ari": -0.007
+    }
+  },
+  "cluster_profiles": [
+    {
+      "cluster": 0,
+      "count": 423,
+      "mean_rmsf": 0.99,
+      "pc13_pct": 48.0,
+      "lpf2_pct": 53.7,
+      "hinge_ratio": 1.24,
+      "mid_term": 0.79,
+      "dccm_p5": -0.33,
+      "sword_multi_pct": 31.0,
+      "enzyme_pct": 35.5
+    },
+    {
+      "cluster": 1,
+      "count": 311,
+      "mean_rmsf": 1.38,
+      "pc13_pct": 65.0,
+      "lpf2_pct": 63.7,
+      "hinge_ratio": 1.25,
+      "mid_term": 0.33,
+      "dccm_p5": -0.39,
+      "sword_multi_pct": 29.3,
+      "enzyme_pct": 32.8
+    },
+    {
+      "cluster": 2,
+      "count": 272,
+      "mean_rmsf": 2.57,
+      "pc13_pct": 75.4,
+      "lpf2_pct": 69.7,
+      "hinge_ratio": 1.51,
+      "mid_term": 0.5,
+      "dccm_p5": -0.61,
+      "sword_multi_pct": 32.7,
+      "enzyme_pct": 24.6
+    },
+    {
+      "cluster": 3,
+      "count": 62,
+      "mean_rmsf": 6.04,
+      "pc13_pct": 81.2,
+      "lpf2_pct": 80.7,
+      "hinge_ratio": 2.5,
+      "mid_term": 0.71,
+      "dccm_p5": -0.68,
+      "sword_multi_pct": 32.3,
+      "enzyme_pct": 14.5
+    }
+  ],
+  "go_enrichment_fdr10": [
+    {
+      "cluster": 2,
+      "term": "identical protein binding",
+      "in_cluster": 36,
+      "total_term": 82,
+      "odds": 2.49,
+      "p": 0.00011860810101913499,
+      "q_fdr": 0.01186
+    }
+  ],
+  "tasks_10fold_5seeds": {
+    "CATH_3class": {
+      "n": 764,
+      "is_binary": false,
+      "views": {
+        "Sequence (ESM-2)": {
+          "metric": "Macro-F1",
+          "mean": 0.7286,
+          "sd": 0.005,
+          "ci95": [
+            0.6963,
+            0.7609
+          ],
+          "bal_acc": 0.7306,
+          "chance": 0.3363
+        },
+        "Static (D_bar)": {
+          "metric": "Macro-F1",
+          "mean": 0.7408,
+          "sd": 0.0086,
+          "ci95": [
+            0.7045,
+            0.7698
+          ],
+          "bal_acc": 0.7482,
+          "chance": 0.338
+        },
+        "Pure Dynamics (R1)": {
+          "metric": "Macro-F1",
+          "mean": 0.554,
+          "sd": 0.0107,
+          "ci95": [
+            0.5187,
+            0.5857
+          ],
+          "bal_acc": 0.5652,
+          "chance": 0.3049
+        },
+        "Full Video (Stat+Dyn)": {
+          "metric": "Macro-F1",
+          "mean": 0.7404,
+          "sd": 0.0107,
+          "ci95": [
+            0.7168,
+            0.7816
+          ],
+          "bal_acc": 0.7446,
+          "chance": 0.3299
+        },
+        "All Fusion (Vid+ESM2)": {
+          "metric": "Macro-F1",
+          "mean": 0.7592,
+          "sd": 0.006,
+          "ci95": [
+            0.7271,
+            0.7939
+          ],
+          "bal_acc": 0.7576,
+          "chance": 0.3263
+        }
+      }
+    },
+    "ECOD_top8": {
+      "n": 835,
+      "is_binary": false,
+      "views": {
+        "Sequence (ESM-2)": {
+          "metric": "Macro-F1",
+          "mean": 0.5063,
+          "sd": 0.0056,
+          "ci95": [
+            0.4699,
+            0.5352
+          ],
+          "bal_acc": 0.5093,
+          "chance": 0.1287
+        },
+        "Static (D_bar)": {
+          "metric": "Macro-F1",
+          "mean": 0.4238,
+          "sd": 0.0055,
+          "ci95": [
+            0.384,
+            0.4487
+          ],
+          "bal_acc": 0.4339,
+          "chance": 0.1133
+        },
+        "Pure Dynamics (R1)": {
+          "metric": "Macro-F1",
+          "mean": 0.2548,
+          "sd": 0.005,
+          "ci95": [
+            0.227,
+            0.2871
+          ],
+          "bal_acc": 0.2705,
+          "chance": 0.1236
+        },
+        "Full Video (Stat+Dyn)": {
+          "metric": "Macro-F1",
+          "mean": 0.4001,
+          "sd": 0.0035,
+          "ci95": [
+            0.3688,
+            0.4373
+          ],
+          "bal_acc": 0.403,
+          "chance": 0.1293
+        },
+        "All Fusion (Vid+ESM2)": {
+          "metric": "Macro-F1",
+          "mean": 0.5168,
+          "sd": 0.0055,
+          "ci95": [
+            0.4804,
+            0.5432
+          ],
+          "bal_acc": 0.52,
+          "chance": 0.1263
+        }
+      }
+    },
+    "SWORD_binary": {
+      "n": 1068,
+      "is_binary": true,
+      "views": {
+        "Sequence (ESM-2)": {
+          "metric": "ROC-AUC",
+          "mean": 0.8926,
+          "sd": 0.0039,
+          "ci95": [
+            0.876,
+            0.9134
+          ],
+          "bal_acc": 0.7937,
+          "chance": 0.5201
+        },
+        "Static (D_bar)": {
+          "metric": "ROC-AUC",
+          "mean": 0.9418,
+          "sd": 0.001,
+          "ci95": [
+            0.9274,
+            0.9547
+          ],
+          "bal_acc": 0.8676,
+          "chance": 0.4641
+        },
+        "Pure Dynamics (R1)": {
+          "metric": "ROC-AUC",
+          "mean": 0.9348,
+          "sd": 0.0016,
+          "ci95": [
+            0.9147,
+            0.9483
+          ],
+          "bal_acc": 0.8725,
+          "chance": 0.4962
+        },
+        "Full Video (Stat+Dyn)": {
+          "metric": "ROC-AUC",
+          "mean": 0.9444,
+          "sd": 0.0011,
+          "ci95": [
+            0.928,
+            0.9559
+          ],
+          "bal_acc": 0.8727,
+          "chance": 0.4712
+        },
+        "All Fusion (Vid+ESM2)": {
+          "metric": "ROC-AUC",
+          "mean": 0.9377,
+          "sd": 0.0029,
+          "ci95": [
+            0.9279,
+            0.9542
+          ],
+          "bal_acc": 0.8491,
+          "chance": 0.5122
+        }
+      }
+    },
+    "Enzyme_binary": {
+      "n": 997,
+      "is_binary": true,
+      "views": {
+        "Sequence (ESM-2)": {
+          "metric": "ROC-AUC",
+          "mean": 0.7512,
+          "sd": 0.0053,
+          "ci95": [
+            0.7243,
+            0.7862
+          ],
+          "bal_acc": 0.6868,
+          "chance": 0.5098
+        },
+        "Static (D_bar)": {
+          "metric": "ROC-AUC",
+          "mean": 0.7553,
+          "sd": 0.0051,
+          "ci95": [
+            0.7326,
+            0.7944
+          ],
+          "bal_acc": 0.6968,
+          "chance": 0.4619
+        },
+        "Pure Dynamics (R1)": {
+          "metric": "ROC-AUC",
+          "mean": 0.7197,
+          "sd": 0.0066,
+          "ci95": [
+            0.6837,
+            0.7501
+          ],
+          "bal_acc": 0.6735,
+          "chance": 0.4656
+        },
+        "Full Video (Stat+Dyn)": {
+          "metric": "ROC-AUC",
+          "mean": 0.7396,
+          "sd": 0.0067,
+          "ci95": [
+            0.7163,
+            0.7815
+          ],
+          "bal_acc": 0.684,
+          "chance": 0.4475
+        },
+        "All Fusion (Vid+ESM2)": {
+          "metric": "ROC-AUC",
+          "mean": 0.7578,
+          "sd": 0.006,
+          "ci95": [
+            0.7306,
+            0.7917
+          ],
+          "bal_acc": 0.6959,
+          "chance": 0.4931
+        }
+      }
+    },
+    "EC_6class": {
+      "n": 317,
+      "is_binary": false,
+      "views": {
+        "Sequence (ESM-2)": {
+          "metric": "Macro-F1",
+          "mean": 0.3587,
+          "sd": 0.0114,
+          "ci95": [
+            0.3134,
+            0.4319
+          ],
+          "bal_acc": 0.3572,
+          "chance": 0.1589
+        },
+        "Static (D_bar)": {
+          "metric": "Macro-F1",
+          "mean": 0.1925,
+          "sd": 0.0054,
+          "ci95": [
+            0.1528,
+            0.2285
+          ],
+          "bal_acc": 0.205,
+          "chance": 0.1554
+        },
+        "Pure Dynamics (R1)": {
+          "metric": "Macro-F1",
+          "mean": 0.1508,
+          "sd": 0.006,
+          "ci95": [
+            0.1246,
+            0.2023
+          ],
+          "bal_acc": 0.1494,
+          "chance": 0.1621
+        },
+        "Full Video (Stat+Dyn)": {
+          "metric": "Macro-F1",
+          "mean": 0.1893,
+          "sd": 0.0108,
+          "ci95": [
+            0.1536,
+            0.2339
+          ],
+          "bal_acc": 0.1874,
+          "chance": 0.1897
+        },
+        "All Fusion (Vid+ESM2)": {
+          "metric": "Macro-F1",
+          "mean": 0.3292,
+          "sd": 0.012,
+          "ci95": [
+            0.2725,
+            0.4008
+          ],
+          "bal_acc": 0.3286,
+          "chance": 0.1402
+        }
+      }
+    },
+    "GO_ATP_binding": {
+      "n": 1068,
+      "is_binary": true,
+      "views": {
+        "Sequence (ESM-2)": {
+          "metric": "ROC-AUC",
+          "mean": 0.7325,
+          "sd": 0.0061,
+          "ci95": [
+            0.6846,
+            0.7861
+          ],
+          "bal_acc": 0.5734,
+          "chance": 0.4613
+        },
+        "Static (D_bar)": {
+          "metric": "ROC-AUC",
+          "mean": 0.5932,
+          "sd": 0.0111,
+          "ci95": [
+            0.5296,
+            0.6597
+          ],
+          "bal_acc": 0.5767,
+          "chance": 0.477
+        },
+        "Pure Dynamics (R1)": {
+          "metric": "ROC-AUC",
+          "mean": 0.6246,
+          "sd": 0.0092,
+          "ci95": [
+            0.5558,
+            0.6736
+          ],
+          "bal_acc": 0.5728,
+          "chance": 0.5627
+        },
+        "Full Video (Stat+Dyn)": {
+          "metric": "ROC-AUC",
+          "mean": 0.5891,
+          "sd": 0.0078,
+          "ci95": [
+            0.5227,
+            0.6463
+          ],
+          "bal_acc": 0.5548,
+          "chance": 0.5461
+        },
+        "All Fusion (Vid+ESM2)": {
+          "metric": "ROC-AUC",
+          "mean": 0.7332,
+          "sd": 0.0044,
+          "ci95": [
+            0.6871,
+            0.7844
+          ],
+          "bal_acc": 0.5667,
+          "chance": 0.4865
+        }
+      }
+    },
+    "GO_RNA_binding": {
+      "n": 1068,
+      "is_binary": true,
+      "views": {
+        "Sequence (ESM-2)": {
+          "metric": "ROC-AUC",
+          "mean": 0.7063,
+          "sd": 0.0103,
+          "ci95": [
+            0.6324,
+            0.7637
+          ],
+          "bal_acc": 0.5737,
+          "chance": 0.4808
+        },
+        "Static (D_bar)": {
+          "metric": "ROC-AUC",
+          "mean": 0.5655,
+          "sd": 0.0058,
+          "ci95": [
+            0.5125,
+            0.6442
+          ],
+          "bal_acc": 0.5237,
+          "chance": 0.4375
+        },
+        "Pure Dynamics (R1)": {
+          "metric": "ROC-AUC",
+          "mean": 0.4967,
+          "sd": 0.0131,
+          "ci95": [
+            0.4279,
+            0.5716
+          ],
+          "bal_acc": 0.4907,
+          "chance": 0.4994
+        },
+        "Full Video (Stat+Dyn)": {
+          "metric": "ROC-AUC",
+          "mean": 0.5573,
+          "sd": 0.0078,
+          "ci95": [
+            0.4964,
+            0.6338
+          ],
+          "bal_acc": 0.518,
+          "chance": 0.4349
+        },
+        "All Fusion (Vid+ESM2)": {
+          "metric": "ROC-AUC",
+          "mean": 0.6922,
+          "sd": 0.0161,
+          "ci95": [
+            0.6269,
+            0.7528
+          ],
+          "bal_acc": 0.5485,
+          "chance": 0.4731
+        }
+      }
+    },
+    "GO_DNA_binding": {
+      "n": 1068,
+      "is_binary": true,
+      "views": {
+        "Sequence (ESM-2)": {
+          "metric": "ROC-AUC",
+          "mean": 0.6993,
+          "sd": 0.0077,
+          "ci95": [
+            0.6346,
+            0.7727
+          ],
+          "bal_acc": 0.5604,
+          "chance": 0.5139
+        },
+        "Static (D_bar)": {
+          "metric": "ROC-AUC",
+          "mean": 0.5408,
+          "sd": 0.0117,
+          "ci95": [
+            0.4752,
+            0.6241
+          ],
+          "bal_acc": 0.5371,
+          "chance": 0.457
+        },
+        "Pure Dynamics (R1)": {
+          "metric": "ROC-AUC",
+          "mean": 0.6184,
+          "sd": 0.0162,
+          "ci95": [
+            0.5739,
+            0.6994
+          ],
+          "bal_acc": 0.5493,
+          "chance": 0.4993
+        },
+        "Full Video (Stat+Dyn)": {
+          "metric": "ROC-AUC",
+          "mean": 0.5524,
+          "sd": 0.02,
+          "ci95": [
+            0.4891,
+            0.6446
+          ],
+          "bal_acc": 0.5232,
+          "chance": 0.477
+        },
+        "All Fusion (Vid+ESM2)": {
+          "metric": "ROC-AUC",
+          "mean": 0.6852,
+          "sd": 0.0122,
+          "ci95": [
+            0.6309,
+            0.7681
+          ],
+          "bal_acc": 0.568,
+          "chance": 0.523
+        }
+      }
+    },
+    "GO_zinc_ion_binding": {
+      "n": 1068,
+      "is_binary": true,
+      "views": {
+        "Sequence (ESM-2)": {
+          "metric": "ROC-AUC",
+          "mean": 0.7046,
+          "sd": 0.01,
+          "ci95": [
+            0.6424,
+            0.7795
+          ],
+          "bal_acc": 0.5874,
+          "chance": 0.5758
+        },
+        "Static (D_bar)": {
+          "metric": "ROC-AUC",
+          "mean": 0.5566,
+          "sd": 0.0196,
+          "ci95": [
+            0.4616,
+            0.603
+          ],
+          "bal_acc": 0.532,
+          "chance": 0.3995
+        },
+        "Pure Dynamics (R1)": {
+          "metric": "ROC-AUC",
+          "mean": 0.5377,
+          "sd": 0.0214,
+          "ci95": [
+            0.4764,
+            0.6284
+          ],
+          "bal_acc": 0.5188,
+          "chance": 0.4169
+        },
+        "Full Video (Stat+Dyn)": {
+          "metric": "ROC-AUC",
+          "mean": 0.5969,
+          "sd": 0.0117,
+          "ci95": [
+            0.5044,
+            0.6611
+          ],
+          "bal_acc": 0.5435,
+          "chance": 0.3496
+        },
+        "All Fusion (Vid+ESM2)": {
+          "metric": "ROC-AUC",
+          "mean": 0.6772,
+          "sd": 0.0131,
+          "ci95": [
+            0.6088,
+            0.7511
+          ],
+          "bal_acc": 0.5735,
+          "chance": 0.4984
+        }
+      }
+    },
+    "MotionCluster_4class": {
+      "n": 1068,
+      "is_binary": false,
+      "views": {
+        "Sequence (ESM-2)": {
+          "metric": "Macro-F1",
+          "mean": 0.3615,
+          "sd": 0.0081,
+          "ci95": [
+            0.3326,
+            0.4005
+          ],
+          "bal_acc": 0.3571,
+          "chance": 0.2504
+        },
+        "Static (D_bar)": {
+          "metric": "Macro-F1",
+          "mean": 0.5087,
+          "sd": 0.0024,
+          "ci95": [
+            0.4725,
+            0.5437
+          ],
+          "bal_acc": 0.5388,
+          "chance": 0.2292
+        }
+      }
+    }
+  }
+}

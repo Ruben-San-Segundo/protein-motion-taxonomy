@@ -1,0 +1,1189 @@
+{
+  "n_proteins": 1068,
+  "resolutions": [
+    256,
+    128,
+    64,
+    32
+  ],
+  "resolution_ablation": {
+    "SWORD_binary": {
+      "CNN_Pure_Dynamics": {
+        "256": {
+          "NoAug": {
+            "metric": "ROC-AUC",
+            "score": 0.9366,
+            "ci95": [
+              0.921,
+              0.9504
+            ],
+            "bal_acc": 0.8693,
+            "acc": 0.8633
+          },
+          "AllAug_TTA": {
+            "metric": "ROC-AUC",
+            "score": 0.9469,
+            "ci95": [
+              0.9328,
+              0.9592
+            ],
+            "bal_acc": 0.8684,
+            "acc": 0.8436
+          }
+        },
+        "128": {
+          "NoAug": {
+            "metric": "ROC-AUC",
+            "score": 0.925,
+            "ci95": [
+              0.9089,
+              0.942
+            ],
+            "bal_acc": 0.8534,
+            "acc": 0.8333
+          },
+          "AllAug_TTA": {
+            "metric": "ROC-AUC",
+            "score": 0.9421,
+            "ci95": [
+              0.9279,
+              0.9549
+            ],
+            "bal_acc": 0.8582,
+            "acc": 0.8193
+          }
+        },
+        "64": {
+          "NoAug": {
+            "metric": "ROC-AUC",
+            "score": 0.917,
+            "ci95": [
+              0.8997,
+              0.9327
+            ],
+            "bal_acc": 0.8408,
+            "acc": 0.824
+          },
+          "AllAug_TTA": {
+            "metric": "ROC-AUC",
+            "score": 0.9385,
+            "ci95": [
+              0.925,
+              0.9515
+            ],
+            "bal_acc": 0.8653,
+            "acc": 0.8371
+          }
+        },
+        "32": {
+          "NoAug": {
+            "metric": "ROC-AUC",
+            "score": 0.8981,
+            "ci95": [
+              0.8766,
+              0.9166
+            ],
+            "bal_acc": 0.8277,
+            "acc": 0.823
+          },
+          "AllAug_TTA": {
+            "metric": "ROC-AUC",
+            "score": 0.9316,
+            "ci95": [
+              0.9143,
+              0.9474
+            ],
+            "bal_acc": 0.8595,
+            "acc": 0.8418
+          }
+        }
+      },
+      "CNN_Full_Video": {
+        "256": {
+          "NoAug": {
+            "metric": "ROC-AUC",
+            "score": 0.9557,
+            "ci95": [
+              0.9436,
+              0.9655
+            ],
+            "bal_acc": 0.8861,
+            "acc": 0.8876
+          },
+          "AllAug_TTA": {
+            "metric": "ROC-AUC",
+            "score": 0.9592,
+            "ci95": [
+              0.9478,
+              0.9693
+            ],
+            "bal_acc": 0.896,
+            "acc": 0.8933
+          }
+        },
+        "128": {
+          "NoAug": {
+            "metric": "ROC-AUC",
+            "score": 0.9537,
+            "ci95": [
+              0.9417,
+              0.9643
+            ],
+            "bal_acc": 0.8769,
+            "acc": 0.8727
+          },
+          "AllAug_TTA": {
+            "metric": "ROC-AUC",
+            "score": 0.9616,
+            "ci95": [
+              0.9503,
+              0.9715
+            ],
+            "bal_acc": 0.8996,
+            "acc": 0.8867
+          }
+        },
+        "64": {
+          "NoAug": {
+            "metric": "ROC-AUC",
+            "score": 0.956,
+            "ci95": [
+              0.9449,
+              0.9659
+            ],
+            "bal_acc": 0.8855,
+            "acc": 0.8811
+          },
+          "AllAug_TTA": {
+            "metric": "ROC-AUC",
+            "score": 0.9606,
+            "ci95": [
+              0.9495,
+              0.97
+            ],
+            "bal_acc": 0.8961,
+            "acc": 0.883
+          }
+        },
+        "32": {
+          "NoAug": {
+            "metric": "ROC-AUC",
+            "score": 0.9531,
+            "ci95": [
+              0.9401,
+              0.963
+            ],
+            "bal_acc": 0.8674,
+            "acc": 0.8801
+          },
+          "AllAug_TTA": {
+            "metric": "ROC-AUC",
+            "score": 0.9628,
+            "ci95": [
+              0.9514,
+              0.9721
+            ],
+            "bal_acc": 0.8999,
+            "acc": 0.8951
+          }
+        }
+      }
+    },
+    "CATH_3class": {
+      "CNN_Pure_Dynamics": {
+        "256": {
+          "NoAug": {
+            "metric": "Macro-F1",
+            "score": 0.6583,
+            "ci95": [
+              0.6199,
+              0.6951
+            ],
+            "bal_acc": 0.6568,
+            "acc": 0.6819
+          },
+          "AllAug_TTA": {
+            "metric": "Macro-F1",
+            "score": 0.6835,
+            "ci95": [
+              0.6457,
+              0.7159
+            ],
+            "bal_acc": 0.6906,
+            "acc": 0.6976
+          }
+        },
+        "128": {
+          "NoAug": {
+            "metric": "Macro-F1",
+            "score": 0.6481,
+            "ci95": [
+              0.611,
+              0.6845
+            ],
+            "bal_acc": 0.6463,
+            "acc": 0.6754
+          },
+          "AllAug_TTA": {
+            "metric": "Macro-F1",
+            "score": 0.7018,
+            "ci95": [
+              0.6655,
+              0.7314
+            ],
+            "bal_acc": 0.7142,
+            "acc": 0.716
+          }
+        },
+        "64": {
+          "NoAug": {
+            "metric": "Macro-F1",
+            "score": 0.6372,
+            "ci95": [
+              0.6006,
+              0.675
+            ],
+            "bal_acc": 0.6312,
+            "acc": 0.6623
+          },
+          "AllAug_TTA": {
+            "metric": "Macro-F1",
+            "score": 0.6839,
+            "ci95": [
+              0.646,
+              0.7175
+            ],
+            "bal_acc": 0.7034,
+            "acc": 0.6898
+          }
+        },
+        "32": {
+          "NoAug": {
+            "metric": "Macro-F1",
+            "score": 0.5629,
+            "ci95": [
+              0.5249,
+              0.6019
+            ],
+            "bal_acc": 0.5553,
+            "acc": 0.5995
+          },
+          "AllAug_TTA": {
+            "metric": "Macro-F1",
+            "score": 0.6237,
+            "ci95": [
+              0.5897,
+              0.6559
+            ],
+            "bal_acc": 0.626,
+            "acc": 0.6427
+          }
+        }
+      },
+      "CNN_Full_Video": {
+        "256": {
+          "NoAug": {
+            "metric": "Macro-F1",
+            "score": 0.7851,
+            "ci95": [
+              0.7518,
+              0.8131
+            ],
+            "bal_acc": 0.7875,
+            "acc": 0.7932
+          },
+          "AllAug_TTA": {
+            "metric": "Macro-F1",
+            "score": 0.7788,
+            "ci95": [
+              0.7476,
+              0.8103
+            ],
+            "bal_acc": 0.7869,
+            "acc": 0.7906
+          }
+        },
+        "128": {
+          "NoAug": {
+            "metric": "Macro-F1",
+            "score": 0.7484,
+            "ci95": [
+              0.715,
+              0.7819
+            ],
+            "bal_acc": 0.7454,
+            "acc": 0.7657
+          },
+          "AllAug_TTA": {
+            "metric": "Macro-F1",
+            "score": 0.7769,
+            "ci95": [
+              0.746,
+              0.8062
+            ],
+            "bal_acc": 0.7868,
+            "acc": 0.7866
+          }
+        },
+        "64": {
+          "NoAug": {
+            "metric": "Macro-F1",
+            "score": 0.7533,
+            "ci95": [
+              0.7235,
+              0.7855
+            ],
+            "bal_acc": 0.7556,
+            "acc": 0.7618
+          },
+          "AllAug_TTA": {
+            "metric": "Macro-F1",
+            "score": 0.7693,
+            "ci95": [
+              0.7393,
+              0.8008
+            ],
+            "bal_acc": 0.7823,
+            "acc": 0.7788
+          }
+        },
+        "32": {
+          "NoAug": {
+            "metric": "Macro-F1",
+            "score": 0.7155,
+            "ci95": [
+              0.6841,
+              0.7531
+            ],
+            "bal_acc": 0.7104,
+            "acc": 0.7277
+          },
+          "AllAug_TTA": {
+            "metric": "Macro-F1",
+            "score": 0.7295,
+            "ci95": [
+              0.6978,
+              0.7604
+            ],
+            "bal_acc": 0.7398,
+            "acc": 0.7382
+          }
+        }
+      }
+    },
+    "Enzyme_binary": {
+      "CNN_Pure_Dynamics": {
+        "256": {
+          "NoAug": {
+            "metric": "ROC-AUC",
+            "score": 0.7349,
+            "ci95": [
+              0.7011,
+              0.7687
+            ],
+            "bal_acc": 0.6908,
+            "acc": 0.7101
+          },
+          "AllAug_TTA": {
+            "metric": "ROC-AUC",
+            "score": 0.7626,
+            "ci95": [
+              0.7296,
+              0.7929
+            ],
+            "bal_acc": 0.7033,
+            "acc": 0.7081
+          }
+        },
+        "128": {
+          "NoAug": {
+            "metric": "ROC-AUC",
+            "score": 0.7381,
+            "ci95": [
+              0.7012,
+              0.7649
+            ],
+            "bal_acc": 0.6984,
+            "acc": 0.7161
+          },
+          "AllAug_TTA": {
+            "metric": "ROC-AUC",
+            "score": 0.7529,
+            "ci95": [
+              0.7166,
+              0.7828
+            ],
+            "bal_acc": 0.6994,
+            "acc": 0.682
+          }
+        },
+        "64": {
+          "NoAug": {
+            "metric": "ROC-AUC",
+            "score": 0.7438,
+            "ci95": [
+              0.707,
+              0.7732
+            ],
+            "bal_acc": 0.6838,
+            "acc": 0.7091
+          },
+          "AllAug_TTA": {
+            "metric": "ROC-AUC",
+            "score": 0.7481,
+            "ci95": [
+              0.7112,
+              0.7812
+            ],
+            "bal_acc": 0.6843,
+            "acc": 0.6911
+          }
+        },
+        "32": {
+          "NoAug": {
+            "metric": "ROC-AUC",
+            "score": 0.6856,
+            "ci95": [
+              0.6469,
+              0.717
+            ],
+            "bal_acc": 0.6419,
+            "acc": 0.68
+          },
+          "AllAug_TTA": {
+            "metric": "ROC-AUC",
+            "score": 0.7174,
+            "ci95": [
+              0.6824,
+              0.7483
+            ],
+            "bal_acc": 0.6721,
+            "acc": 0.7111
+          }
+        }
+      },
+      "CNN_Full_Video": {
+        "256": {
+          "NoAug": {
+            "metric": "ROC-AUC",
+            "score": 0.7408,
+            "ci95": [
+              0.7036,
+              0.773
+            ],
+            "bal_acc": 0.7043,
+            "acc": 0.7242
+          },
+          "AllAug_TTA": {
+            "metric": "ROC-AUC",
+            "score": 0.7645,
+            "ci95": [
+              0.7311,
+              0.7939
+            ],
+            "bal_acc": 0.7059,
+            "acc": 0.7232
+          }
+        },
+        "128": {
+          "NoAug": {
+            "metric": "ROC-AUC",
+            "score": 0.7647,
+            "ci95": [
+              0.7308,
+              0.7953
+            ],
+            "bal_acc": 0.7103,
+            "acc": 0.7332
+          },
+          "AllAug_TTA": {
+            "metric": "ROC-AUC",
+            "score": 0.7562,
+            "ci95": [
+              0.7206,
+              0.7886
+            ],
+            "bal_acc": 0.7119,
+            "acc": 0.7302
+          }
+        },
+        "64": {
+          "NoAug": {
+            "metric": "ROC-AUC",
+            "score": 0.7673,
+            "ci95": [
+              0.7372,
+              0.7966
+            ],
+            "bal_acc": 0.715,
+            "acc": 0.7322
+          },
+          "AllAug_TTA": {
+            "metric": "ROC-AUC",
+            "score": 0.7463,
+            "ci95": [
+              0.7135,
+              0.7774
+            ],
+            "bal_acc": 0.6901,
+            "acc": 0.7312
+          }
+        },
+        "32": {
+          "NoAug": {
+            "metric": "ROC-AUC",
+            "score": 0.7156,
+            "ci95": [
+              0.6775,
+              0.7454
+            ],
+            "bal_acc": 0.6761,
+            "acc": 0.7071
+          },
+          "AllAug_TTA": {
+            "metric": "ROC-AUC",
+            "score": 0.7282,
+            "ci95": [
+              0.69,
+              0.7579
+            ],
+            "bal_acc": 0.6855,
+            "acc": 0.7302
+          }
+        }
+      }
+    },
+    "GO_ATP_binding": {
+      "CNN_Pure_Dynamics": {
+        "256": {
+          "NoAug": {
+            "metric": "ROC-AUC",
+            "score": 0.5756,
+            "ci95": [
+              0.5179,
+              0.6368
+            ],
+            "bal_acc": 0.5214,
+            "acc": 0.6676
+          },
+          "AllAug_TTA": {
+            "metric": "ROC-AUC",
+            "score": 0.6152,
+            "ci95": [
+              0.5575,
+              0.6796
+            ],
+            "bal_acc": 0.5705,
+            "acc": 0.6142
+          }
+        },
+        "128": {
+          "NoAug": {
+            "metric": "ROC-AUC",
+            "score": 0.5721,
+            "ci95": [
+              0.5063,
+              0.6292
+            ],
+            "bal_acc": 0.5334,
+            "acc": 0.7453
+          },
+          "AllAug_TTA": {
+            "metric": "ROC-AUC",
+            "score": 0.5878,
+            "ci95": [
+              0.5294,
+              0.6499
+            ],
+            "bal_acc": 0.5372,
+            "acc": 0.6301
+          }
+        },
+        "64": {
+          "NoAug": {
+            "metric": "ROC-AUC",
+            "score": 0.562,
+            "ci95": [
+              0.4982,
+              0.6242
+            ],
+            "bal_acc": 0.5359,
+            "acc": 0.75
+          },
+          "AllAug_TTA": {
+            "metric": "ROC-AUC",
+            "score": 0.5819,
+            "ci95": [
+              0.5249,
+              0.6487
+            ],
+            "bal_acc": 0.5354,
+            "acc": 0.6601
+          }
+        },
+        "32": {
+          "NoAug": {
+            "metric": "ROC-AUC",
+            "score": 0.6013,
+            "ci95": [
+              0.5349,
+              0.6646
+            ],
+            "bal_acc": 0.5188,
+            "acc": 0.8961
+          },
+          "AllAug_TTA": {
+            "metric": "ROC-AUC",
+            "score": 0.575,
+            "ci95": [
+              0.5156,
+              0.6378
+            ],
+            "bal_acc": 0.53,
+            "acc": 0.6835
+          }
+        }
+      },
+      "CNN_Full_Video": {
+        "256": {
+          "NoAug": {
+            "metric": "ROC-AUC",
+            "score": 0.5908,
+            "ci95": [
+              0.5293,
+              0.6463
+            ],
+            "bal_acc": 0.5621,
+            "acc": 0.7097
+          },
+          "AllAug_TTA": {
+            "metric": "ROC-AUC",
+            "score": 0.6123,
+            "ci95": [
+              0.5493,
+              0.6719
+            ],
+            "bal_acc": 0.5911,
+            "acc": 0.7191
+          }
+        },
+        "128": {
+          "NoAug": {
+            "metric": "ROC-AUC",
+            "score": 0.5891,
+            "ci95": [
+              0.5364,
+              0.6499
+            ],
+            "bal_acc": 0.5398,
+            "acc": 0.735
+          },
+          "AllAug_TTA": {
+            "metric": "ROC-AUC",
+            "score": 0.5888,
+            "ci95": [
+              0.5263,
+              0.6633
+            ],
+            "bal_acc": 0.5528,
+            "acc": 0.6592
+          }
+        },
+        "64": {
+          "NoAug": {
+            "metric": "ROC-AUC",
+            "score": 0.534,
+            "ci95": [
+              0.4753,
+              0.5949
+            ],
+            "bal_acc": 0.4927,
+            "acc": 0.7809
+          },
+          "AllAug_TTA": {
+            "metric": "ROC-AUC",
+            "score": 0.5663,
+            "ci95": [
+              0.5006,
+              0.6263
+            ],
+            "bal_acc": 0.5463,
+            "acc": 0.6582
+          }
+        },
+        "32": {
+          "NoAug": {
+            "metric": "ROC-AUC",
+            "score": 0.5742,
+            "ci95": [
+              0.4984,
+              0.641
+            ],
+            "bal_acc": 0.5133,
+            "acc": 0.897
+          },
+          "AllAug_TTA": {
+            "metric": "ROC-AUC",
+            "score": 0.5986,
+            "ci95": [
+              0.5298,
+              0.6655
+            ],
+            "bal_acc": 0.5648,
+            "acc": 0.7481
+          }
+        }
+      }
+    },
+    "GO_DNA_binding": {
+      "CNN_Pure_Dynamics": {
+        "256": {
+          "NoAug": {
+            "metric": "ROC-AUC",
+            "score": 0.619,
+            "ci95": [
+              0.5443,
+              0.6861
+            ],
+            "bal_acc": 0.5849,
+            "acc": 0.7584
+          },
+          "AllAug_TTA": {
+            "metric": "ROC-AUC",
+            "score": 0.6438,
+            "ci95": [
+              0.5698,
+              0.7134
+            ],
+            "bal_acc": 0.6105,
+            "acc": 0.7013
+          }
+        },
+        "128": {
+          "NoAug": {
+            "metric": "ROC-AUC",
+            "score": 0.6058,
+            "ci95": [
+              0.5305,
+              0.6704
+            ],
+            "bal_acc": 0.5369,
+            "acc": 0.8034
+          },
+          "AllAug_TTA": {
+            "metric": "ROC-AUC",
+            "score": 0.6413,
+            "ci95": [
+              0.5775,
+              0.6997
+            ],
+            "bal_acc": 0.5946,
+            "acc": 0.7013
+          }
+        },
+        "64": {
+          "NoAug": {
+            "metric": "ROC-AUC",
+            "score": 0.5942,
+            "ci95": [
+              0.5187,
+              0.6596
+            ],
+            "bal_acc": 0.5533,
+            "acc": 0.8043
+          },
+          "AllAug_TTA": {
+            "metric": "ROC-AUC",
+            "score": 0.6342,
+            "ci95": [
+              0.5641,
+              0.699
+            ],
+            "bal_acc": 0.5695,
+            "acc": 0.7294
+          }
+        },
+        "32": {
+          "NoAug": {
+            "metric": "ROC-AUC",
+            "score": 0.5941,
+            "ci95": [
+              0.5167,
+              0.659
+            ],
+            "bal_acc": 0.5116,
+            "acc": 0.9064
+          },
+          "AllAug_TTA": {
+            "metric": "ROC-AUC",
+            "score": 0.643,
+            "ci95": [
+              0.568,
+              0.7112
+            ],
+            "bal_acc": 0.5813,
+            "acc": 0.7968
+          }
+        }
+      },
+      "CNN_Full_Video": {
+        "256": {
+          "NoAug": {
+            "metric": "ROC-AUC",
+            "score": 0.6234,
+            "ci95": [
+              0.5631,
+              0.6895
+            ],
+            "bal_acc": 0.5815,
+            "acc": 0.7369
+          },
+          "AllAug_TTA": {
+            "metric": "ROC-AUC",
+            "score": 0.6289,
+            "ci95": [
+              0.5681,
+              0.6851
+            ],
+            "bal_acc": 0.5712,
+            "acc": 0.6873
+          }
+        },
+        "128": {
+          "NoAug": {
+            "metric": "ROC-AUC",
+            "score": 0.6342,
+            "ci95": [
+              0.555,
+              0.7013
+            ],
+            "bal_acc": 0.5763,
+            "acc": 0.7875
+          },
+          "AllAug_TTA": {
+            "metric": "ROC-AUC",
+            "score": 0.6497,
+            "ci95": [
+              0.5778,
+              0.7205
+            ],
+            "bal_acc": 0.6029,
+            "acc": 0.7472
+          }
+        },
+        "64": {
+          "NoAug": {
+            "metric": "ROC-AUC",
+            "score": 0.6263,
+            "ci95": [
+              0.5544,
+              0.7001
+            ],
+            "bal_acc": 0.5572,
+            "acc": 0.8418
+          },
+          "AllAug_TTA": {
+            "metric": "ROC-AUC",
+            "score": 0.6324,
+            "ci95": [
+              0.5639,
+              0.6983
+            ],
+            "bal_acc": 0.5386,
+            "acc": 0.7463
+          }
+        },
+        "32": {
+          "NoAug": {
+            "metric": "ROC-AUC",
+            "score": 0.6676,
+            "ci95": [
+              0.6015,
+              0.726
+            ],
+            "bal_acc": 0.5285,
+            "acc": 0.9232
+          },
+          "AllAug_TTA": {
+            "metric": "ROC-AUC",
+            "score": 0.6354,
+            "ci95": [
+              0.5642,
+              0.7023
+            ],
+            "bal_acc": 0.5666,
+            "acc": 0.8745
+          }
+        }
+      }
+    }
+  },
+  "aug_ablation_64": {
+    "SWORD_binary": {
+      "CNN_Pure_Dynamics": {
+        "NoAug (1x)": {
+          "metric": "ROC-AUC",
+          "score": 0.9166,
+          "ci95": [
+            0.899,
+            0.9325
+          ],
+          "bal_acc": 0.8422,
+          "acc": 0.8258
+        },
+        "+RealReplicas (3x)": {
+          "metric": "ROC-AUC",
+          "score": 0.9086,
+          "ci95": [
+            0.8896,
+            0.9254
+          ],
+          "bal_acc": 0.8151,
+          "acc": 0.8137
+        },
+        "+GeoAug +TTA (6x)": {
+          "metric": "ROC-AUC",
+          "score": 0.9346,
+          "ci95": [
+            0.9196,
+            0.9499
+          ],
+          "bal_acc": 0.8356,
+          "acc": 0.7846
+        },
+        "+All_Aug +TTA (8x)": {
+          "metric": "ROC-AUC",
+          "score": 0.9383,
+          "ci95": [
+            0.9243,
+            0.9511
+          ],
+          "bal_acc": 0.8697,
+          "acc": 0.8408
+        }
+      },
+      "CNN_Full_Video": {
+        "NoAug (1x)": {
+          "metric": "ROC-AUC",
+          "score": 0.956,
+          "ci95": [
+            0.9449,
+            0.9659
+          ],
+          "bal_acc": 0.8855,
+          "acc": 0.8811
+        },
+        "+RealReplicas (3x)": {
+          "metric": "ROC-AUC",
+          "score": 0.951,
+          "ci95": [
+            0.9382,
+            0.961
+          ],
+          "bal_acc": 0.8704,
+          "acc": 0.882
+        },
+        "+GeoAug +TTA (6x)": {
+          "metric": "ROC-AUC",
+          "score": 0.957,
+          "ci95": [
+            0.9461,
+            0.9666
+          ],
+          "bal_acc": 0.8953,
+          "acc": 0.867
+        },
+        "+All_Aug +TTA (8x)": {
+          "metric": "ROC-AUC",
+          "score": 0.9606,
+          "ci95": [
+            0.9495,
+            0.97
+          ],
+          "bal_acc": 0.8961,
+          "acc": 0.883
+        }
+      }
+    },
+    "CATH_3class": {
+      "CNN_Pure_Dynamics": {
+        "NoAug (1x)": {
+          "metric": "Macro-F1",
+          "score": 0.6318,
+          "ci95": [
+            0.5963,
+            0.6712
+          ],
+          "bal_acc": 0.6256,
+          "acc": 0.6584
+        },
+        "+RealReplicas (3x)": {
+          "metric": "Macro-F1",
+          "score": 0.6598,
+          "ci95": [
+            0.6189,
+            0.6933
+          ],
+          "bal_acc": 0.6522,
+          "acc": 0.6806
+        },
+        "+GeoAug +TTA (6x)": {
+          "metric": "Macro-F1",
+          "score": 0.6292,
+          "ci95": [
+            0.5953,
+            0.6662
+          ],
+          "bal_acc": 0.662,
+          "acc": 0.6335
+        },
+        "+All_Aug +TTA (8x)": {
+          "metric": "Macro-F1",
+          "score": 0.6836,
+          "ci95": [
+            0.6456,
+            0.7165
+          ],
+          "bal_acc": 0.7034,
+          "acc": 0.6898
+        }
+      },
+      "CNN_Full_Video": {
+        "NoAug (1x)": {
+          "metric": "Macro-F1",
+          "score": 0.7533,
+          "ci95": [
+            0.7235,
+            0.7855
+          ],
+          "bal_acc": 0.7556,
+          "acc": 0.7618
+        },
+        "+RealReplicas (3x)": {
+          "metric": "Macro-F1",
+          "score": 0.7479,
+          "ci95": [
+            0.717,
+            0.7777
+          ],
+          "bal_acc": 0.7402,
+          "acc": 0.7592
+        },
+        "+GeoAug +TTA (6x)": {
+          "metric": "Macro-F1",
+          "score": 0.7503,
+          "ci95": [
+            0.7163,
+            0.7817
+          ],
+          "bal_acc": 0.7686,
+          "acc": 0.7579
+        },
+        "+All_Aug +TTA (8x)": {
+          "metric": "Macro-F1",
+          "score": 0.7693,
+          "ci95": [
+            0.7393,
+            0.8008
+          ],
+          "bal_acc": 0.7823,
+          "acc": 0.7788
+        }
+      }
+    },
+    "Enzyme_binary": {
+      "CNN_Pure_Dynamics": {
+        "NoAug (1x)": {
+          "metric": "ROC-AUC",
+          "score": 0.7408,
+          "ci95": [
+            0.7039,
+            0.7708
+          ],
+          "bal_acc": 0.6876,
+          "acc": 0.7131
+        },
+        "+RealReplicas (3x)": {
+          "metric": "ROC-AUC",
+          "score": 0.7134,
+          "ci95": [
+            0.675,
+            0.7517
+          ],
+          "bal_acc": 0.6606,
+          "acc": 0.7071
+        },
+        "+GeoAug +TTA (6x)": {
+          "metric": "ROC-AUC",
+          "score": 0.7494,
+          "ci95": [
+            0.7125,
+            0.7786
+          ],
+          "bal_acc": 0.6996,
+          "acc": 0.6991
+        },
+        "+All_Aug +TTA (8x)": {
+          "metric": "ROC-AUC",
+          "score": 0.7472,
+          "ci95": [
+            0.7094,
+            0.7812
+          ],
+          "bal_acc": 0.6798,
+          "acc": 0.6871
+        }
+      },
+      "CNN_Full_Video": {
+        "NoAug (1x)": {
+          "metric": "ROC-AUC",
+          "score": 0.7673,
+          "ci95": [
+            0.7372,
+            0.7966
+          ],
+          "bal_acc": 0.715,
+          "acc": 0.7322
+        },
+        "+RealReplicas (3x)": {
+          "metric": "ROC-AUC",
+          "score": 0.7206,
+          "ci95": [
+            0.6841,
+            0.7508
+          ],
+          "bal_acc": 0.6437,
+          "acc": 0.7001
+        },
+        "+GeoAug +TTA (6x)": {
+          "metric": "ROC-AUC",
+          "score": 0.7671,
+          "ci95": [
+            0.733,
+            0.797
+          ],
+          "bal_acc": 0.7058,
+          "acc": 0.7272
+        },
+        "+All_Aug +TTA (8x)": {
+          "metric": "ROC-AUC",
+          "score": 0.7463,
+          "ci95": [
+            0.7135,
+            0.7774
+          ],
+          "bal_acc": 0.6901,
+          "acc": 0.7312
+        }
+      }
+    }
+  },
+  "full_video_channels": [
+    "D_bar_norm",
+    "sigma_norm",
+    "sigma_abs",
+    "DCCM",
+    "F_lin(nu=1.0)",
+    "F_flory(nu=0.5)"
+  ]
+}

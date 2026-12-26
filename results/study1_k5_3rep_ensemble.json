@@ -1,0 +1,267 @@
+{
+  "quality": {
+    "R1_only (100ns)": {
+      "sil": 0.2398,
+      "ch": 419.2,
+      "db": 1.38
+    },
+    "R2_only (100ns)": {
+      "sil": 0.2183,
+      "ch": 400.8,
+      "db": 1.37
+    },
+    "R3_only (100ns)": {
+      "sil": 0.2173,
+      "ch": 414.2,
+      "db": 1.37
+    },
+    "3Rep_Mean (300ns)": {
+      "sil": 0.22,
+      "ch": 456.3,
+      "db": 1.36
+    },
+    "3Rep_Pooled (3204 traj)": {
+      "sil": 0.219,
+      "ch": 1227.3,
+      "db": 1.388
+    }
+  },
+  "agreements": {
+    "3RepMean_vs_IndR1": {
+      "acc": 0.4972,
+      "adj1": 0.9569,
+      "ari": 0.4265,
+      "nmi": 0.5008
+    },
+    "3RepMean_vs_IndR2": {
+      "acc": 0.4981,
+      "adj1": 0.9223,
+      "ari": 0.4574,
+      "nmi": 0.4924
+    },
+    "3RepMean_vs_IndR3": {
+      "acc": 0.5131,
+      "adj1": 0.9345,
+      "ari": 0.5129,
+      "nmi": 0.5262
+    },
+    "3RepMean_vs_ProjR1": {
+      "acc": 0.7603,
+      "adj1": 0.9391,
+      "ari": 0.4896,
+      "nmi": 0.5161
+    },
+    "3RepMean_vs_ProjR2": {
+      "acc": 0.7594,
+      "adj1": 0.9242,
+      "ari": 0.4906,
+      "nmi": 0.5001
+    },
+    "3RepMean_vs_ProjR3": {
+      "acc": 0.7893,
+      "adj1": 0.9494,
+      "ari": 0.5453,
+      "nmi": 0.5534
+    },
+    "3RepMean_vs_PooledMean": {
+      "acc": 0.573,
+      "adj1": 0.9869,
+      "ari": 0.714,
+      "nmi": 0.7577
+    },
+    "Pooled_R1_vs_R2": {
+      "acc": 0.6423,
+      "adj1": 0.824,
+      "ari": 0.315,
+      "nmi": 0.3462
+    },
+    "Pooled_R1_vs_R3": {
+      "acc": 0.6386,
+      "adj1": 0.8343,
+      "ari": 0.3162,
+      "nmi": 0.3391
+    },
+    "Pooled_R2_vs_R3": {
+      "acc": 0.6227,
+      "adj1": 0.8155,
+      "ari": 0.289,
+      "nmi": 0.3213
+    }
+  },
+  "profiles_3rep_mean": [
+    {
+      "cluster": 0,
+      "n": 258,
+      "pct": 24.2,
+      "rmsf": 0.89,
+      "pc13_pct": 45.9,
+      "lpf2_pct": 52.7,
+      "hinge": 1.22,
+      "mid_term": 0.93,
+      "dccm_p5": -0.31,
+      "sword_multi_pct": 25.6,
+      "enzyme_pct": 34.1
+    },
+    {
+      "cluster": 1,
+      "n": 302,
+      "pct": 28.3,
+      "rmsf": 1.19,
+      "pc13_pct": 56.6,
+      "lpf2_pct": 59.6,
+      "hinge": 1.24,
+      "mid_term": 0.45,
+      "dccm_p5": -0.36,
+      "sword_multi_pct": 30.5,
+      "enzyme_pct": 35.1
+    },
+    {
+      "cluster": 2,
+      "n": 236,
+      "pct": 22.1,
+      "rmsf": 1.88,
+      "pc13_pct": 72.8,
+      "lpf2_pct": 68.0,
+      "hinge": 1.27,
+      "mid_term": 0.28,
+      "dccm_p5": -0.5,
+      "sword_multi_pct": 24.2,
+      "enzyme_pct": 24.2
+    },
+    {
+      "cluster": 3,
+      "n": 154,
+      "pct": 14.4,
+      "rmsf": 2.02,
+      "pc13_pct": 69.0,
+      "lpf2_pct": 63.9,
+      "hinge": 1.65,
+      "mid_term": 0.8,
+      "dccm_p5": -0.57,
+      "sword_multi_pct": 55.8,
+      "enzyme_pct": 34.4
+    },
+    {
+      "cluster": 4,
+      "n": 118,
+      "pct": 11.0,
+      "rmsf": 4.8,
+      "pc13_pct": 78.0,
+      "lpf2_pct": 76.3,
+      "hinge": 2.04,
+      "mid_term": 0.6,
+      "dccm_p5": -0.65,
+      "sword_multi_pct": 25.4,
+      "enzyme_pct": 20.3
+    }
+  ],
+  "enrichment_3rep_mean_fdr10": [
+    {
+      "ontology": "go_p",
+      "cluster": 2,
+      "term": "regulation of DNA-templated transcription",
+      "in_cluster": 11,
+      "total_term": 21,
+      "odds": 4.02,
+      "p": 0.002074567750800031,
+      "q_fdr": 0.09854
+    },
+    {
+      "ontology": "go_p",
+      "cluster": 4,
+      "term": "negative regulation of transcription by RNA polymerase II",
+      "in_cluster": 7,
+      "total_term": 18,
+      "odds": 5.38,
+      "p": 0.0019019907181765695,
+      "q_fdr": 0.09854
+    },
+    {
+      "ontology": "go_c",
+      "cluster": 4,
+      "term": "nucleoplasm",
+      "in_cluster": 17,
+      "total_term": 55,
+      "odds": 4.04,
+      "p": 3.262203112143054e-05,
+      "q_fdr": 0.00235
+    },
+    {
+      "ontology": "go_c",
+      "cluster": 4,
+      "term": "chromatin",
+      "in_cluster": 9,
+      "total_term": 18,
+      "odds": 8.63,
+      "p": 3.7661381710056084e-05,
+      "q_fdr": 0.00235
+    },
+    {
+      "ontology": "go_c",
+      "cluster": 4,
+      "term": "nucleus",
+      "in_cluster": 23,
+      "total_term": 115,
+      "odds": 2.26,
+      "p": 0.001976307607598178,
+      "q_fdr": 0.08235
+    },
+    {
+      "ontology": "ec_top",
+      "cluster": 0,
+      "term": "EC3_Hydrolases",
+      "in_cluster": 35,
+      "total_term": 97,
+      "odds": 1.89,
+      "p": 0.0038820706136182886,
+      "q_fdr": 0.07764
+    },
+    {
+      "ontology": "ec_top",
+      "cluster": 2,
+      "term": "Non-Enzyme",
+      "in_cluster": 166,
+      "total_term": 669,
+      "odds": 1.55,
+      "p": 0.0032528478175753496,
+      "q_fdr": 0.07764
+    }
+  ],
+  "cm_3rep_mean_vs_ind_r1": [
+    [
+      247,
+      6,
+      5,
+      0,
+      0
+    ],
+    [
+      94,
+      184,
+      22,
+      2,
+      0
+    ],
+    [
+      1,
+      99,
+      16,
+      120,
+      0
+    ],
+    [
+      21,
+      4,
+      113,
+      10,
+      6
+    ],
+    [
+      0,
+      0,
+      13,
+      31,
+      74
+    ]
+  ]
+}

@@ -1,0 +1,172 @@
+{
+  "SWORD_binary": {
+    "Seq (ESM-2)": {
+      "LogReg": 0.8954,
+      "SVM-RBF": 0.8853,
+      "RF": 0.8383,
+      "MLP": 0.8846
+    },
+    "Static (D_bar)": {
+      "LogReg": 0.9421,
+      "SVM-RBF": 0.9469,
+      "RF": 0.9465,
+      "MLP": 0.937
+    },
+    "Pure Dyn": {
+      "LogReg": 0.9332,
+      "SVM-RBF": 0.9348,
+      "RF": 0.9303,
+      "MLP": 0.9329
+    },
+    "All Fusion": {
+      "LogReg": 0.9418,
+      "SVM-RBF": 0.9341,
+      "RF": 0.9384,
+      "MLP": 0.9362
+    }
+  },
+  "CATH_3class": {
+    "Seq (ESM-2)": {
+      "LogReg": 0.7299,
+      "SVM-RBF": 0.6896,
+      "RF": 0.6292,
+      "MLP": 0.7177
+    },
+    "Static (D_bar)": {
+      "LogReg": 0.7371,
+      "SVM-RBF": 0.7635,
+      "RF": 0.7885,
+      "MLP": 0.779
+    },
+    "Pure Dyn": {
+      "LogReg": 0.5531,
+      "SVM-RBF": 0.3852,
+      "RF": 0.4935,
+      "MLP": 0.4628
+    },
+    "All Fusion": {
+      "LogReg": 0.7609,
+      "SVM-RBF": 0.7308,
+      "RF": 0.7714,
+      "MLP": 0.7435
+    }
+  },
+  "ECOD_top8": {
+    "Seq (ESM-2)": {
+      "LogReg": 0.5043,
+      "SVM-RBF": 0.4107,
+      "RF": 0.3918,
+      "MLP": 0.4458
+    },
+    "Static (D_bar)": {
+      "LogReg": 0.4167,
+      "SVM-RBF": 0.3953,
+      "RF": 0.4261,
+      "MLP": 0.3816
+    },
+    "Pure Dyn": {
+      "LogReg": 0.2604,
+      "SVM-RBF": 0.1536,
+      "RF": 0.2674,
+      "MLP": 0.1394
+    },
+    "All Fusion": {
+      "LogReg": 0.5128,
+      "SVM-RBF": 0.4539,
+      "RF": 0.4789,
+      "MLP": 0.4565
+    }
+  },
+  "Enzyme_binary": {
+    "Seq (ESM-2)": {
+      "LogReg": 0.7572,
+      "SVM-RBF": 0.8089,
+      "RF": 0.7869,
+      "MLP": 0.7701
+    },
+    "Static (D_bar)": {
+      "LogReg": 0.7654,
+      "SVM-RBF": 0.7756,
+      "RF": 0.7548,
+      "MLP": 0.7586
+    },
+    "Pure Dyn": {
+      "LogReg": 0.7192,
+      "SVM-RBF": 0.7425,
+      "RF": 0.7463,
+      "MLP": 0.7292
+    },
+    "All Fusion": {
+      "LogReg": 0.7622,
+      "SVM-RBF": 0.8136,
+      "RF": 0.8005,
+      "MLP": 0.7675
+    }
+  },
+  "GO_ATP_binding": {
+    "Seq (ESM-2)": {
+      "LogReg": 0.7368,
+      "SVM-RBF": 0.735,
+      "RF": 0.7108,
+      "MLP": 0.6278
+    },
+    "Static (D_bar)": {
+      "LogReg": 0.5955,
+      "SVM-RBF": 0.6224,
+      "RF": 0.6333,
+      "MLP": 0.6012
+    },
+    "Pure Dyn": {
+      "LogReg": 0.614,
+      "SVM-RBF": 0.589,
+      "RF": 0.6152,
+      "MLP": 0.547
+    },
+    "All Fusion": {
+      "LogReg": 0.7353,
+      "SVM-RBF": 0.7215,
+      "RF": 0.6976,
+      "MLP": 0.5903
+    }
+  },
+  "GO_DNA_binding": {
+    "Seq (ESM-2)": {
+      "LogReg": 0.7042,
+      "SVM-RBF": 0.6378,
+      "RF": 0.6253,
+      "MLP": 0.5461
+    },
+    "Static (D_bar)": {
+      "LogReg": 0.5506,
+      "SVM-RBF": 0.5159,
+      "RF": 0.5801,
+      "MLP": 0.5403
+    },
+    "Pure Dyn": {
+      "LogReg": 0.6376,
+      "SVM-RBF": 0.544,
+      "RF": 0.6365,
+      "MLP": 0.5581
+    },
+    "All Fusion": {
+      "LogReg": 0.7013,
+      "SVM-RBF": 0.649,
+      "RF": 0.6373,
+      "MLP": 0.4975
+    }
+  },
+  "Motion_K5_300ns": {
+    "Seq (ESM-2)": {
+      "LogReg": 0.3071,
+      "SVM-RBF": 0.2846,
+      "RF": 0.2849,
+      "MLP": 0.2893
+    },
+    "Static (D_bar)": {
+      "LogReg": 0.454,
+      "SVM-RBF": 0.4762,
+      "RF": 0.4407,
+      "MLP": 0.4577
+    }
+  }
+}

@@ -1,0 +1,358 @@
+{
+  "k": 5,
+  "n_proteins": 1068,
+  "projection_metrics": {
+    "R1_vs_R2": {
+      "acc": 0.6498,
+      "adj1_acc": 0.8361,
+      "jump3_rate": 0.0056,
+      "ari": 0.3356,
+      "nmi": 0.3383,
+      "cm": [
+        [
+          269,
+          53,
+          38,
+          2,
+          1
+        ],
+        [
+          56,
+          181,
+          19,
+          37,
+          0
+        ],
+        [
+          30,
+          20,
+          96,
+          13,
+          10
+        ],
+        [
+          3,
+          33,
+          22,
+          94,
+          11
+        ],
+        [
+          0,
+          0,
+          21,
+          5,
+          54
+        ]
+      ]
+    },
+    "R1_vs_R3": {
+      "acc": 0.676,
+      "adj1_acc": 0.8474,
+      "jump3_rate": 0.0075,
+      "ari": 0.3791,
+      "nmi": 0.3665,
+      "cm": [
+        [
+          276,
+          48,
+          35,
+          2,
+          2
+        ],
+        [
+          50,
+          191,
+          16,
+          35,
+          1
+        ],
+        [
+          17,
+          16,
+          101,
+          19,
+          16
+        ],
+        [
+          3,
+          38,
+          17,
+          96,
+          9
+        ],
+        [
+          0,
+          0,
+          14,
+          8,
+          58
+        ]
+      ]
+    },
+    "R2_vs_R3": {
+      "acc": 0.6358,
+      "adj1_acc": 0.8287,
+      "jump3_rate": 0.0066,
+      "ari": 0.3189,
+      "nmi": 0.3242,
+      "cm": [
+        [
+          260,
+          59,
+          35,
+          4,
+          0
+        ],
+        [
+          55,
+          175,
+          19,
+          37,
+          1
+        ],
+        [
+          29,
+          21,
+          103,
+          21,
+          22
+        ],
+        [
+          2,
+          38,
+          11,
+          89,
+          11
+        ],
+        [
+          0,
+          0,
+          15,
+          9,
+          52
+        ]
+      ]
+    }
+  },
+  "consensus_3rep": {
+    "unanimous_3of3": 541,
+    "unanimous_pct": 50.7,
+    "majority_at_least_2of3": 1013,
+    "majority_pct": 94.9,
+    "all_different": 55,
+    "all_different_pct": 5.1
+  },
+  "per_cluster_retention": [
+    {
+      "cluster": 0,
+      "name": "C0_Rigid",
+      "n_r1": 363,
+      "exact_mean_pct": 75.1,
+      "adj1_mean_pct": 89.0
+    },
+    {
+      "cluster": 1,
+      "name": "C1_MildTerm",
+      "n_r1": 293,
+      "exact_mean_pct": 63.5,
+      "adj1_mean_pct": 87.5
+    },
+    {
+      "cluster": 2,
+      "name": "C2_InterDom",
+      "n_r1": 169,
+      "exact_mean_pct": 58.3,
+      "adj1_mean_pct": 78.4
+    },
+    {
+      "cluster": 3,
+      "name": "C3_LargeTerm",
+      "n_r1": 163,
+      "exact_mean_pct": 58.3,
+      "adj1_mean_pct": 76.4
+    },
+    {
+      "cluster": 4,
+      "name": "C4_ExtremeHinge",
+      "n_r1": 80,
+      "exact_mean_pct": 70.0,
+      "adj1_mean_pct": 78.1
+    }
+  ],
+  "independent_fit_agreement": {
+    "IndR1_vs_IndR2": {
+      "acc": 0.6292,
+      "ari": 0.3094,
+      "nmi": 0.3391
+    },
+    "IndR1_vs_IndR3": {
+      "acc": 0.6021,
+      "ari": 0.2919,
+      "nmi": 0.3394
+    },
+    "IndR2_vs_IndR3": {
+      "acc": 0.6152,
+      "ari": 0.2856,
+      "nmi": 0.3286
+    }
+  },
+  "independent_fit_profiles": {
+    "R1": [
+      {
+        "cluster": 0,
+        "n": 363,
+        "rmsf": 0.94,
+        "pc13_pct": 46.6,
+        "hinge": 1.23,
+        "mid_term": 0.82,
+        "sword_multi_pct": 29.2,
+        "enzyme_pct": 36.1
+      },
+      {
+        "cluster": 1,
+        "n": 293,
+        "rmsf": 1.29,
+        "pc13_pct": 62.6,
+        "hinge": 1.23,
+        "mid_term": 0.32,
+        "sword_multi_pct": 28.7,
+        "enzyme_pct": 31.7
+      },
+      {
+        "cluster": 2,
+        "n": 169,
+        "rmsf": 2.01,
+        "pc13_pct": 68.8,
+        "hinge": 1.59,
+        "mid_term": 0.75,
+        "sword_multi_pct": 49.1,
+        "enzyme_pct": 32.0
+      },
+      {
+        "cluster": 3,
+        "n": 163,
+        "rmsf": 2.53,
+        "pc13_pct": 78.2,
+        "hinge": 1.31,
+        "mid_term": 0.28,
+        "sword_multi_pct": 19.6,
+        "enzyme_pct": 22.7
+      },
+      {
+        "cluster": 4,
+        "n": 80,
+        "rmsf": 5.56,
+        "pc13_pct": 80.4,
+        "hinge": 2.35,
+        "mid_term": 0.71,
+        "sword_multi_pct": 32.5,
+        "enzyme_pct": 16.2
+      }
+    ],
+    "R2": [
+      {
+        "cluster": 0,
+        "n": 303,
+        "rmsf": 0.92,
+        "pc13_pct": 45.8,
+        "hinge": 1.22,
+        "mid_term": 0.89,
+        "sword_multi_pct": 25.7,
+        "enzyme_pct": 35.3
+      },
+      {
+        "cluster": 1,
+        "n": 326,
+        "rmsf": 1.25,
+        "pc13_pct": 59.2,
+        "hinge": 1.24,
+        "mid_term": 0.39,
+        "sword_multi_pct": 29.4,
+        "enzyme_pct": 31.3
+      },
+      {
+        "cluster": 2,
+        "n": 176,
+        "rmsf": 2.1,
+        "pc13_pct": 69.6,
+        "hinge": 1.64,
+        "mid_term": 0.83,
+        "sword_multi_pct": 55.7,
+        "enzyme_pct": 33.5
+      },
+      {
+        "cluster": 3,
+        "n": 189,
+        "rmsf": 2.24,
+        "pc13_pct": 76.5,
+        "hinge": 1.32,
+        "mid_term": 0.27,
+        "sword_multi_pct": 20.6,
+        "enzyme_pct": 24.9
+      },
+      {
+        "cluster": 4,
+        "n": 74,
+        "rmsf": 6.12,
+        "pc13_pct": 80.1,
+        "hinge": 2.29,
+        "mid_term": 0.64,
+        "sword_multi_pct": 27.0,
+        "enzyme_pct": 17.6
+      }
+    ],
+    "R3": [
+      {
+        "cluster": 0,
+        "n": 259,
+        "rmsf": 0.87,
+        "pc13_pct": 43.4,
+        "hinge": 1.21,
+        "mid_term": 0.87,
+        "sword_multi_pct": 25.5,
+        "enzyme_pct": 35.9
+      },
+      {
+        "cluster": 1,
+        "n": 295,
+        "rmsf": 1.22,
+        "pc13_pct": 57.6,
+        "hinge": 1.22,
+        "mid_term": 0.44,
+        "sword_multi_pct": 31.9,
+        "enzyme_pct": 34.2
+      },
+      {
+        "cluster": 2,
+        "n": 165,
+        "rmsf": 1.87,
+        "pc13_pct": 68.3,
+        "hinge": 1.61,
+        "mid_term": 0.93,
+        "sword_multi_pct": 53.3,
+        "enzyme_pct": 35.2
+      },
+      {
+        "cluster": 3,
+        "n": 234,
+        "rmsf": 1.99,
+        "pc13_pct": 74.2,
+        "hinge": 1.3,
+        "mid_term": 0.27,
+        "sword_multi_pct": 22.2,
+        "enzyme_pct": 22.6
+      },
+      {
+        "cluster": 4,
+        "n": 115,
+        "rmsf": 5.14,
+        "pc13_pct": 80.0,
+        "hinge": 2.11,
+        "mid_term": 0.62,
+        "sword_multi_pct": 27.0,
+        "enzyme_pct": 20.0
+      }
+    ]
+  }
+}

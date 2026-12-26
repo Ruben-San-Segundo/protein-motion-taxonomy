@@ -1,0 +1,94 @@
+{
+  "MotionCluster_5class_R1": {
+    "counts": [
+      363,
+      293,
+      169,
+      163,
+      80
+    ],
+    "views": {
+      "Sequence (ESM-2)": {
+        "metric": "Macro-F1",
+        "mean": 0.3068,
+        "sd": 0.0121,
+        "ci95": [
+          0.2702,
+          0.3312
+        ],
+        "bal_acc": 0.3053,
+        "chance": 0.2116
+      },
+      "Static (D_bar)": {
+        "metric": "Macro-F1",
+        "mean": 0.4597,
+        "sd": 0.0056,
+        "ci95": [
+          0.4253,
+          0.4922
+        ],
+        "bal_acc": 0.4786,
+        "chance": 0.173
+      },
+      "Static + Sequence (D_bar + ESM-2)": {
+        "metric": "Macro-F1",
+        "mean": 0.4337,
+        "sd": 0.0082,
+        "ci95": [
+          0.3958,
+          0.4646
+        ],
+        "bal_acc": 0.4292,
+        "chance": 0.2014
+      }
+    },
+    "paired_p_static_vs_seq": 7e-06,
+    "paired_p_fusion_vs_static": 0.255365
+  },
+  "MotionCluster_5class_3RepMean": {
+    "counts": [
+      258,
+      302,
+      236,
+      154,
+      118
+    ],
+    "views": {
+      "Sequence (ESM-2)": {
+        "metric": "Macro-F1",
+        "mean": 0.316,
+        "sd": 0.008,
+        "ci95": [
+          0.2752,
+          0.3345
+        ],
+        "bal_acc": 0.3156,
+        "chance": 0.211
+      },
+      "Static (D_bar)": {
+        "metric": "Macro-F1",
+        "mean": 0.4536,
+        "sd": 0.0074,
+        "ci95": [
+          0.4243,
+          0.4833
+        ],
+        "bal_acc": 0.469,
+        "chance": 0.1886
+      },
+      "Static + Sequence (D_bar + ESM-2)": {
+        "metric": "Macro-F1",
+        "mean": 0.4127,
+        "sd": 0.0044,
+        "ci95": [
+          0.3762,
+          0.4364
+        ],
+        "bal_acc": 0.4103,
+        "chance": 0.2083
+      }
+    },
+    "paired_p_static_vs_seq": 2e-06,
+    "paired_p_fusion_vs_static": 0.011515
+  }
+}
